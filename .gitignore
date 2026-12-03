@@ -1,0 +1,10 @@
+**/.venv/
+**/.venv-linux/
+**/__pycache__/
+**/.pytest_cache/
+**/node_modules/
+**/dist/
+**/.git/
+*.pyc
+.env
+proteinsolver/.git-upstream-backup/

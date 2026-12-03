@@ -1,0 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+biopython==1.79
+fastapi==0.141.1
+uvicorn==0.54.0
+python-multipart==0.0.32
+kmbio @ https://gitlab.com/kimlab/kmbio/-/archive/v2.1.0/kmbio-v2.1.0.zip
+numpy==2.4.6
+scipy==1.17.1
+networkx==3.6.1
+pandas==3.0.6
+pydantic==2.13.5
+numba
+torch==2.4.1+cpu
+torch-geometric==2.8.0.post1
