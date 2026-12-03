@@ -24,3 +24,4 @@ kmtools @ https://gitlab.com/kimlab/kmtools/-/archive/v0.2.8/kmtools-v0.2.8.zip
 mdtraj==1.10.3
 tables
 sqlalchemy
+paramiko
