@@ -27,3 +27,4 @@ sqlalchemy
 paramiko
 retrying
 pyarrow
+pyarrow
