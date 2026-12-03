@@ -26,3 +26,4 @@ tables
 sqlalchemy
 paramiko
 retrying
+pyarrow
