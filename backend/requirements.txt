@@ -27,3 +27,4 @@ sqlalchemy
 paramiko
 retrying
 pyarrow==19.0.1
+pytest==8.3.5
