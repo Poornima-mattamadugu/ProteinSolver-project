@@ -21,3 +21,4 @@ torch-scatter
 tenacity
 mmtf-python==1.1.3
 kmtools @ https://gitlab.com/kimlab/kmtools/-/archive/v0.2.8/kmtools-v0.2.8.zip
+mdtraj==1.11.1.post2
