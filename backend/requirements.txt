@@ -26,5 +26,10 @@ tables
 sqlalchemy
 paramiko
 retrying
-pyarrow
-pyarrow
+pyarrow==19.0.1
+pyarrow==19.0.1
+tables
+sqlalchemy
+paramiko
+retrying
+pyarrow==19.0.1
