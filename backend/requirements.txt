@@ -13,3 +13,4 @@ numba
 torch==2.4.1+cpu
 torch-geometric==2.8.0.post1
 tenacity
+mmtf-python==1.1.3
