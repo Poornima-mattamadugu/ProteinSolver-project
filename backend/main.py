@@ -32,7 +32,7 @@ from proteinsolver.utils.protein_design import design_sequence
 from proteinsolver.utils.protein_sequence import AMINO_ACIDS
 
 
-NUM_CANDIDATES = 3
+NUM_CANDIDATES = int(__import__("os").environ.get("NUM_CANDIDATES", "3"))
 TEMPERATURE = 3.0
 
 app = FastAPI(
