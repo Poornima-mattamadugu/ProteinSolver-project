@@ -327,9 +327,10 @@ useEffect(() => {
             <div>
               <div className="eyebrow">AI-POWERED PROTEIN ENGINEERING</div>
               <h1 className="project-title">
-                Fast and Feasible Protein Design
-                <span>using Graph Neural Networks</span>
+                 Fast and Flexible Protein Design
+              <span>Using Deep Graph Neural Networks</span>
               </h1>
+              
               <p>
                 An AI-powered inverse protein design system using a pretrained
                 Graph Neural Network to generate and rank amino-acid sequences
@@ -906,7 +907,7 @@ useEffect(() => {
           <footer className="page-footer">
             <div>
               <strong>
-                Fast and Feasible Protein Design using Graph Neural Networks
+                Fast and Flexible Protein Design Using Deep Graph Neural Networks
               </strong>
             </div>
             <span>Powered by the pretrained ProteinSolver model</span>
